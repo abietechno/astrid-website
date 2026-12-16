@@ -1,0 +1,6 @@
+{
+  "name": "Astrid Basjar — Penyanyi & Penulis Lagu",
+  "description": "Portfolio resmi, galeri karya visual, biografi, dan pemutar musik interaktif untuk penyanyi pop-soul Indonesia Astrid Basjar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
